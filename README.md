@@ -14,6 +14,7 @@ Las tareas son de cualquier índole:
 - Colaborar con la población civil.
 - Destruir cualquier tipo de vehículo enemigo.
 
+____________________________________________________________________________________
 
 This is an Arma Reforger mission in which a team of SAS Special Forces soldiers is deployed to the island of Everon to destabilize the region.
 
